@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "AI Football Training Generator",
-    short_name: "FootyTrain",
+    name: "FOOTPRO:AI Football Fitness and Training Plans Generator",
+    short_name: "FOOTPRO",
     description: "Personalised AI football fitness and training plans.",
     start_url: "/",
     display: "standalone",
