@@ -1,8 +1,8 @@
 // public/sw.js
 const CACHE_PREFIX = "ai-football-training-";
-const CACHE_VERSION = "v1";
+const CACHE_VERSION = "v2";
 const CACHE_NAME = `${CACHE_PREFIX}${CACHE_VERSION}`;
-const OFFLINE_URL = "/offline";
+const OFFLINE_URL = "/offline.html";
 
 // 1. Install: save the offline page
 self.addEventListener("install", (event) => {
