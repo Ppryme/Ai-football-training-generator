@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "AI Football Training Generator",
+  title: "FOOTPRO:AI Football Fitness and Training Plans Generator",
   description: "Personalised AI football fitness and training plans.",
 };
 
